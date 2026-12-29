@@ -1,0 +1,57 @@
+# Sound credits
+
+Real recordings from Freesound, taken from the FSD50K dataset (Eduardo Fonseca, Xavier Favory, Jordi Pons, Frederic Font, Xavier Serra; CC BY 4.0, https://doi.org/10.5281/zenodo.4060432). Changes: cut to length, filtered, levelled, mixed to mono and packed into voices.bin. CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ CC0: https://creativecommons.org/publicdomain/zero/1.0/
+
+- "Breathless Coughing_2" by Drkvixn91 (Freesound 317439), CC0
+- "manCough1.wav" by Zabuhailo (Freesound 149043), CC BY 3.0
+- "Male Choking_2" by Drkvixn91 (Freesound 317440), CC0
+- "Burp or Puke.wav" by BigKahuna360 (Freesound 263508), CC0
+- "Male Death 2" by scorpion67890 (Freesound 396799), CC0
+- "Sad cry 7" by jorickhoofd (Freesound 180314), CC BY 3.0
+- "Short scared scream 2" by jorickhoofd (Freesound 180341), CC BY 3.0
+- "Short scared scream 3" by jorickhoofd (Freesound 180344), CC BY 3.0
+- "Ha OWW!!" by dream4dreamtheater (Freesound 161367), CC BY 3.0
+- "Scream_Male_01.wav" by LittleRobotSoundFactory (Freesound 270446), CC BY 3.0
+- "male scream.aif" by MAJ061785 (Freesound 85554), CC BY 3.0
+- "yell 2.wav" by Corsica_S (Freesound 163728), CC BY 3.0
+- "male_sneeze.wav" by reinsamba (Freesound 47274), CC BY 3.0
+- "Sneeze, Single, A.wav" by InspectorJ (Freesound 352177), CC BY 3.0
+- "Sneeze, Single, D.wav" by InspectorJ (Freesound 368802), CC BY 3.0
+- "Male gasp" by pfranzen (Freesound 416510), CC BY 3.0
+- "Male Gasp 1.wav" by jawbutch (Freesound 344407), CC0
+- "Screams of Frustration" by jorickhoofd (Freesound 178410), CC BY 3.0
+- "Male Snore 2.wav" by mattyharm (Freesound 432996), CC0
+- "four coughs.wav" by Reitanna (Freesound 343986), CC0
+- "real cough.wav" by Reitanna (Freesound 252240), CC0
+- "two coughs.wav" by Reitanna (Freesound 343880), CC0
+- "real choking cough2.wav" by Reitanna (Freesound 252241), CC0
+- "real choking cough.wav" by Reitanna (Freesound 252242), CC0
+- "disgusting cough.wav" by Reitanna (Freesound 252223), CC0
+- "whimpering oh god.wav" by Reitanna (Freesound 344039), CC0
+- "long sigh.wav" by Reitanna (Freesound 242907), CC0
+- "cracky ah.wav" by Reitanna (Freesound 344028), CC0
+- "AOOHa.wav" by Reitanna (Freesound 343962), CC0
+- "D'OH!.wav" by Reitanna (Freesound 343960), CC0
+- "Woman Scream 4" by J.Zazvurek (Freesound 353291), CC BY 3.0
+- "Woman Scream Monique 2.wav" by J.Zazvurek (Freesound 353294), CC BY 3.0
+- "Woman Scream 1" by J.Zazvurek (Freesound 353296), CC BY 3.0
+- "Sneeze.mp3" by LittleRainySeasons (Freesound 342814), CC BY 3.0
+- "Sneeze Female x3 JGray.wav" by JGrayArt (Freesound 156844), CC0
+- "big gasp.wav" by Reitanna (Freesound 343878), CC0
+- "surprised gasps.wav" by Reitanna (Freesound 232472), CC0
+- "RAAAAAAAAAW!!!.wav" by Reitanna (Freesound 343955), CC0
+- "GET OFF!.wav" by Reitanna (Freesound 343966), CC0
+- "so frustrated.wav" by Reitanna (Freesound 344000), CC0
+- "Snoring_Female.wav" by Cell31_Sound_Productions (Freesound 376925), CC BY 3.0
+- "clean wet gulps.wav" by Wizage (Freesound 418853), CC0
+- "burp32.wav" by Reitanna (Freesound 232451), CC0
+- "Kuvaruutu särkyy / TV-screen blows up, a hammer is thrown and the monitor explodes, splinters chink" by YleArkisto (Freesound 270811), CC BY 3.0
+- "Herätyskello, pirisevä / Alarm clock, mechanical, ringing alarm (Junghans)" by YleArkisto (Freesound 329894), CC BY 3.0
+- "JacobsLadderSingle2.flac" by Halleck (Freesound 19487), CC BY 3.0
+- "box crash.mp3" by animationIsaac (Freesound 149899), CC0
+- "Water splash, emptying a bucket 8" by wormer2 (Freesound 417992), CC0
+- "D2_kidslaughing.mp3" by Iamgiorgio (Freesound 371342), CC0
+- "Brushing teeth" by Caitlin_100 (Freesound 366969), CC0
+- "Breaking glass 10" by jorickhoofd (Freesound 179230), CC BY 3.0
+- "Breaking plate 1" by jorickhoofd (Freesound 179251), CC BY 3.0
+- "Hiss/Spray Burst" by zerolagtime (Freesound 231550), CC BY 3.0
