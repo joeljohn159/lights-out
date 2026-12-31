@@ -1,5 +1,6 @@
 // Rendering: baked + live light mixing, and the camera "film" pipeline.
 import * as THREE from 'three';
+import { view, phone } from './phone.js';
 export const LAMP = new THREE.Vector3(0, 2.47, -.36), HALL = new THREE.Vector3(-3.05, 2.45, -.3), MOON = new THREE.Vector3(-1, -.66, -.06).normalize();
 const lin = (r, g, b) => new THREE.Vector3(r, g, b);
 export const U = {                                   // shared by every patched material
@@ -105,7 +106,7 @@ export function bakeEnv(renderer, scene) {            // photograph the room, da
 const VS = 'varying vec2 v; void main(){ v=uv; gl_Position=vec4(position.xy,0.,1.); }';
 export class Film {
   constructor(r, cam) {
-    this.r = r; this.cam = cam; this.scale = Math.min(1, 1280 / innerWidth); this.q = new THREE.Mesh(new THREE.PlaneGeometry(2, 2)); this.q.frustumCulled = false; this.s = new THREE.Scene(); this.s.add(this.q); this.c = new THREE.Camera();
+    this.r = r; this.cam = cam; this.scale = phone ? Math.min(devicePixelRatio, 1.25) : Math.min(1, 1280 / innerWidth); this.q = new THREE.Mesh(new THREE.PlaneGeometry(2, 2)); this.q.frustumCulled = false; this.s = new THREE.Scene(); this.s.add(this.q); this.c = new THREE.Camera();
     const M = (f, u) => new THREE.ShaderMaterial({ vertexShader: VS, fragmentShader: f, uniforms: Object.fromEntries(Object.entries(u).map(([k, v]) => [k, { value: v }])), depthTest: false, depthWrite: false });
     const V2 = () => new THREE.Vector2(), V3 = () => new THREE.Vector3();
     this.vol = M(`varying vec2 v; uniform sampler2D d; uniform mat4 ipv; uniform vec3 cp,md,ph; uniform float t,moon,hall,lamp; uniform vec4 tp; uniform vec3 td;
@@ -132,7 +133,7 @@ export class Film {
     this.size();
   }
   size() {
-    const r = this.r, w = innerWidth, h = innerHeight; r.setPixelRatio(this.scale); r.setSize(w, h); this.cam.aspect = w / h; this.cam.fov = w < h ? 78 : 62; this.cam.updateProjectionMatrix();
+    const r = this.r, { w, h } = view; r.setPixelRatio(this.scale); r.setSize(w, h); this.cam.aspect = w / h; this.cam.fov = w < h ? 78 : 62; this.cam.updateProjectionMatrix();
     const W = Math.max(2, Math.floor(w * this.scale)), H = Math.max(2, Math.floor(h * this.scale)); this.a?.dispose(); this.a?.depthTexture?.dispose(); [this.b, this.vt, ...(this.bl || []), ...(this.bu || [])].forEach(x => x?.dispose());
     const T = (w, h, o = {}) => new THREE.WebGLRenderTarget(Math.max(1, w | 0), Math.max(1, h | 0), { type: THREE.HalfFloatType, depthBuffer: false, ...o });
     this.a = T(W, H, { depthBuffer: true, samples: 2, depthTexture: new THREE.DepthTexture(W, H, THREE.UnsignedIntType) }); this.b = T(W / 2, H / 2); this.vt = T(W / 3, H / 3); this.W = W; this.H = H;
